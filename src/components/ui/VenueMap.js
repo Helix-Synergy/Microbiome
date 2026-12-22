@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React from 'react';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
@@ -21,7 +21,7 @@ const tileOptions = {
 };
 
 const VenueMap = () => {
-  const [tileURL, setTileURL] = useState(tileOptions["Carto Light"]);
+  const tileURL = tileOptions["Carto Light"];
   const position = [39.4554, -0.3516]; // Example: Valencia
   const greenIcon = new L.Icon({
     iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-black.png',
