@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will MICROBIOME-2027 take place?",
     answer:
-      "MICROBIOME-2027 will held on June 29–30, 2027, in Amsterdam, Netherlands",
+      "MICROBIOME-2027 will be held on June 29–30, 2027, in Amsterdam, Netherlands",
   },
   {
     question: "What are the highlights of MICROBIOME-2027?",
