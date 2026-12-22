@@ -24,7 +24,7 @@ const ChatMessages = ({ messages, isLoading, onSendMessage }) => {
 
   const markdownComponents = {
     p: ({node, ...props}) => <p className="mb-2 last:mb-0" {...props} />,
-    a: ({node, ...props}) => <a className="text-blue-600 hover:text-blue-800 underline underline-offset-2 font-medium" target="_blank" rel="noopener noreferrer" {...props} />,
+    a: ({node, ...props}) => <a className="text-blue-600 hover:text-blue-800 underline underline-offset-2 font-medium" target="_blank" rel="noopener noreferrer" {...props}>{props.children}</a>,
     ul: ({node, ...props}) => <ul className="list-disc pl-5 mb-2 space-y-1" {...props} />,
     ol: ({node, ...props}) => <ol className="list-decimal pl-5 mb-2 space-y-1" {...props} />,
     li: ({node, ...props}) => <li {...props} />,
