@@ -6,8 +6,6 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import QuickLinks from "./components/ui/QuickLinks";
 import ScrollToTop from "./components/ScrollToTop";
-import EpmTemplate from "./components/epms/EpmTemplate";
-import OratorDetails from "./components/orators/OratorsDetails";
 import Venue from "./pages/Venue"
 
 // Pages (eagerly loaded)
